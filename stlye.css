@@ -86,6 +86,10 @@
     height: 100%;
 }
 
+.items {
+    margin: 40px 0 0 0;
+}
+
 .course {
     text-align: center;
     font-size: 60px;
@@ -125,17 +129,18 @@
     color: #555;
 }
 
-.aboutsection{
+.aboutsection {
+    margin: 40px 0 0 0;
     background-color: rgb(255, 0, 115);
     text-align: center;
 }
 
-.discription{
+.discription {
     color: white;
     padding: 100px;
 }
 
-.card-section{
+.card-section {
     display: flex;
     justify-content: center;
     gap: 30px;
@@ -143,20 +148,71 @@
     flex-wrap: wrap;
 }
 
-.aboutcard{
+.aboutcard {
     width: 300px;
     background-color: #ffffff;
     padding: 20px;
     border-radius: 10px;
     text-align: center;
     border: 1px solid black;
-  
+
 }
 
-.aboutcard img{
+.aboutcard img {
     width: 100%;
     height: 200px;
     object-fit: cover;
     border-radius: 10px;
     border: 1px solid black;
+}
+
+
+.type {
+    margin-top: 100px;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.types {
+    width: 300px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    border: 1px solid black;
+}
+
+.types img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 1px solid black;
+}
+
+
+body {
+    margin: 0;
+    padding: 0;
+    /* font-family: Arial; */
+}
+
+.footer {
+    background: black;
+    text-align: center;
+    padding: 40px;
+}
+
+.footer h2 {
+    color: white;
+    margin-bottom: 20px;
+}
+
+.icons a {
+    color: white;
+    font-size: 40px;
+    margin: 10px;
 }
